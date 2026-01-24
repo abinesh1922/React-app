@@ -1,0 +1,41 @@
+.calculator {
+    width: 41vw;
+    height: 70vh;
+    border: rgb(244, 37, 37);
+    padding: 20px;
+    margin: auto;
+    position: relative;
+    top: 10rem;
+    background-color: rgb(222, 227, 233);
+    display: grid;
+    gap: 5px;
+    border-radius: 10px;
+}
+.calculator>.form-calc {
+    display: flex;
+    justify-content: space-between;
+    width: 40vw;
+    height: 10vh;
+    gap: 5px;
+}
+.calculator>.form-calc>button{
+    width: 25vw;
+    font-size: 20px;
+    border: none;
+}
+.calculator>.form-calc>button:hover{
+    background-color: rgba(199, 207, 214, 0.485);
+}
+.calculator>.form-calc>input{
+    width: 100%;
+    border: none;
+    text-align: end;
+    outline: none;
+    font-size: 40px;
+}
+.calculator>.form-calc>.evaluate{
+    background-color:rgb(49, 49, 180);
+}
+.calculator>.form-calc>.evaluate:hover{
+    background-color: rgb(70, 70, 214);
+}

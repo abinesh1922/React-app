@@ -15,9 +15,9 @@ const UserLogin = () => {
     ]);
 
     const userDetails = (e) => {
-        setUser(prev => (
-            { ...prev, [e.target.id]: e.target.value }
-        ))
+        setUser (
+            {[e.target.id]: e.target.value }
+        )
         console.log(user);
     }
 
@@ -88,3 +88,4 @@ const UserLogin = () => {
 }
 
 export default UserLogin;
+ 
